@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>I4 - COLOUR THE RAINBOW</title>
+    <link rel="icon" type="image/png" href="../menu/img/logo.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="cabecera">
+        <div class="cinta-contenedor">
+            <h1 class="cinta">LEVEL I4</h1>
+        </div>
+        <p class="pregunta">COLOUR THE RAINBOW!</p>
+
+        <div class="acciones">
+            <button class="boton boton-ayuda" id="ayuda" aria-label="How to play">?</button>
+
+            <button class="boton boton-sonido" id="sonido" aria-label="Sound">
+                <img id="imagen-sonido" src="img/sound_on.svg" alt="">
+            </button>
+            <a class="boton boton-volver" href="../menu/src/index.html">BACK ←</a>
+        </div>
+    </header>
+
+    <main class="juego">
+
+        <!-- El arco: franjas grises, las franjas de color encima (ocultas hasta pintarlas) y las nubes -->
+        <div class="arco" id="arco">
+            <img class="franja" src="img/rainbow/band1.svg" alt="">
+            <img class="franja" src="img/rainbow/band2.svg" alt="">
+            <img class="franja" src="img/rainbow/band3.svg" alt="">
+            <img class="franja" src="img/rainbow/band4.svg" alt="">
+            <img class="franja" src="img/rainbow/band5.svg" alt="">
+            <img class="franja" src="img/rainbow/band6.svg" alt="">
+
+            <img class="pintura" data-color="RED"    src="img/rainbow/red.svg" alt="">
+            <img class="pintura" data-color="ORANGE" src="img/rainbow/orange.svg" alt="">
+            <img class="pintura" data-color="YELLOW" src="img/rainbow/yellow.svg" alt="">
+            <img class="pintura" data-color="GREEN"  src="img/rainbow/green.svg" alt="">
+            <img class="pintura" data-color="BLUE"   src="img/rainbow/blue.svg" alt="">
+            <img class="pintura" data-color="PURPLE" src="img/rainbow/purple.svg" alt="">
+
+            <img class="nubes" src="img/rainbow/clouds.svg" alt="">
+
+            <p class="mensaje" id="mensaje" role="status" hidden></p>
+        </div>
+
+        <div class="colores" id="colores">
+            <button class="color" data-color="RED"    aria-label="Red"><img src="img/colors/red.svg" alt="" draggable="false"></button>
+            <button class="color" data-color="ORANGE" aria-label="Orange"><img src="img/colors/orange.svg" alt="" draggable="false"></button>
+            <button class="color" data-color="YELLOW" aria-label="Yellow"><img src="img/colors/yellow.svg" alt="" draggable="false"></button>
+            <button class="color" data-color="GREEN"  aria-label="Green"><img src="img/colors/green.svg" alt="" draggable="false"></button>
+            <button class="color" data-color="BLUE"   aria-label="Blue"><img src="img/colors/blue.svg" alt="" draggable="false"></button>
+            <button class="color" data-color="PURPLE" aria-label="Purple"><img src="img/colors/purple.svg" alt="" draggable="false"></button>
+        </div>
+    </main>
+
+    <!-- TUTORIAL -->
+    <dialog class="tutorial" id="tutorial" aria-labelledby="titulo-tutorial">
+        <div class="cinta-contenedor">
+            <h2 class="cinta cinta-pequena" id="titulo-tutorial">HOW TO PLAY</h2>
+        </div>
+
+        <ol class="pasos">
+            <li class="paso">
+                <img src="img/tutorial/step1.svg" alt="">
+                <p>LOOK at the rainbow.</p>
+            </li>
+            <li class="paso">
+                <img src="img/tutorial/step2.svg" alt="">
+                <p>DRAG a colour to a stripe.</p>
+            </li>
+            <li class="paso">
+                <img src="img/tutorial/step3.svg" alt="">
+                <p>YES? It fills! NO? Try again!</p>
+            </li>
+            <li class="paso">
+                <img src="img/tutorial/step4.svg" alt="">
+                <p>6 stripes = YOU WIN!</p>
+            </li>
+        </ol>
+
+        <button class="boton boton-ok" id="cerrar-tutorial">OK, LET'S PLAY!</button>
+    </dialog>
+
+    <script src="i4.js"></script>
+</body>
+</html>
