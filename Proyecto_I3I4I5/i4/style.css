@@ -99,7 +99,6 @@ body {
     height: 46px;
 }
 
-/* ===== TUTORIAL ===== */
 .tutorial {
     margin: auto;
     width: min(1200px, 94vw);
@@ -158,7 +157,6 @@ body {
     padding: 0 40px;
 }
 
-/* ===== JUEGO ===== */
 .juego {
     position: relative;
     flex: 1;
@@ -169,7 +167,6 @@ body {
     gap: 2.5vh;
 }
 
-/* El arco es una pila de imágenes del mismo tamaño, una encima de otra */
 .arco {
     position: relative;
     width: min(50vw, 84vh);
@@ -186,12 +183,10 @@ body {
     user-select: none;
 }
 
-/* Franja gris bajo el color que se está arrastrando */
 .franja.objetivo {
     filter: brightness(0.8);
 }
 
-/* Franjas de color: ocultas hasta que se suelta encima el color correcto */
 .pintura {
     opacity: 0;
     transition: opacity 0.4s;
@@ -201,7 +196,6 @@ body {
     opacity: 1;
 }
 
-/* Color equivocado: el arco dice que no */
 .arco.temblar {
     animation: temblar 0.4s;
 }
@@ -213,7 +207,6 @@ body {
     80% { transform: translateX(8px); }
 }
 
-/* Mensaje en el centro del arco */
 .mensaje {
     position: absolute;
     left: 50%;
@@ -241,14 +234,13 @@ body {
     gap: clamp(12px, 2.4vw, 34px);
 }
 
-/* Cada color es una imagen dentro de un botón */
 .color {
     width: clamp(70px, 7.5vw, 110px);
     background: none;
     border: none;
     border-radius: 50%;
     cursor: grab;
-    touch-action: none;   /* el dedo arrastra el color en vez de mover la página */
+    touch-action: none;
     user-select: none;
 }
 
@@ -258,17 +250,14 @@ body {
     pointer-events: none;
 }
 
-/* El color que se queda en la fila mientras se arrastra */
 .color.arrastrando img {
     opacity: 0.3;
 }
 
-/* Un color ya usado en el arco deja su hueco vacío */
 .color.usado {
     visibility: hidden;
 }
 
-/* Copia del color que sigue al puntero */
 .copia {
     position: fixed;
     z-index: 10;
@@ -276,7 +265,6 @@ body {
     pointer-events: none;
 }
 
-/* En ventanas estrechas los botones bajan bajo el título para no taparlo */
 @media (max-width: 1150px) {
     .acciones {
         position: static;
